@@ -1,0 +1,1 @@
+* [Page wordpress](https://wordpress.org/plugins/dezo-tools/) 
