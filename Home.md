@@ -1,5 +1,3 @@
-# Dezo Tools
-
 Dezo Tools est un plugin tous en un pour ameliorer votre wordpress.
 
 ## Description
